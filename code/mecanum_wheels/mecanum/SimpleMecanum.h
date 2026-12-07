@@ -10,4 +10,5 @@ public:
     void move(double forward, double sideways, double rotate);
     void move(Wheel wheel, double percentage);
     int32_t getEncoder(Wheel wheel) const;
+    void stop(){move(0,0,0);}
 };

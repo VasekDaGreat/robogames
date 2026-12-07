@@ -22,10 +22,11 @@ struct WheelPins {
 
 // Original wheel1 through wheel4, in the same order as Drive::Wheel.
 const WheelPins pins[] = {
-    {3,  2,  4,  5,  true},
     {11, 12, A0, A1, true},
-    {9,  8,  A2, A3, false},
+    {3,  2,  4,  5,  true},
     {10, 7,  A4, A5, false},
+    {9,  8,  A2, A3, false},
+
 };
 
 volatile uint32_t ticks[4] = {};
